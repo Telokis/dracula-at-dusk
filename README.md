@@ -2,7 +2,7 @@
 
 A fork of [Dracula at Night Official](https://github.com/bceskavich/dracula-at-night), with a pastel flavor.
 
-![Screenshot](https://dzwonsemrish7.cloudfront.net/items/2q3r15432s3H00013u1j/Screen%20Shot%202018-06-02%20at%2010.16.01.png)
+![Screenshot](https://gitlab.com/Telokis/dracula-at-dusk/-/raw/master/demo.png)
 
 ## Install
 
