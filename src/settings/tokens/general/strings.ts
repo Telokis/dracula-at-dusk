@@ -13,10 +13,10 @@ export default ({ base }: Colors): TokenSettings[] => [
       'punctuation.definition.string.begin',
       'punctuation.definition.string.end',
       'punctuation.support.type.property-name.begin',
-      'punctuation.support.type.property-name.end'
+      'punctuation.support.type.property-name.end',
     ],
     settings: {
-      foreground: base.yellow
-    }
-  }
+      foreground: base.yellow,
+    },
+  },
 ];

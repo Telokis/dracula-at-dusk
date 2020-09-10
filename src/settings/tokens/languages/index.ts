@@ -12,6 +12,7 @@ import haskell from './haskell';
 import htmlCssJsx from './html-jsx-css';
 import java from './java';
 import javascript from './javascript';
+import json from './json';
 import lua from './lua';
 import makefile from './makefile';
 import markdown from './markdown';
@@ -43,6 +44,7 @@ export default (colors): TokenSettings[] => [
   ...htmlCssJsx(colors),
   ...java(colors),
   ...javascript(colors),
+  ...json(colors),
   ...lua(colors),
   ...makefile(colors),
   ...markdown(colors),
@@ -59,5 +61,5 @@ export default (colors): TokenSettings[] => [
   ...swift(colors),
   ...toml(colors),
   ...typescript(colors),
-  ...yaml(colors)
+  ...yaml(colors),
 ];
