@@ -1,9 +1,9 @@
 {
 	"name": "theme-dracula-at-dusk",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"displayName": "Dracula At Dusk",
 	"description": "Dracula At Dusk — A Dracula at night fork, with a pastel flavor",
-	"publisher": "Telokis2",
+	"publisher": "Telokis",
 	"license": "MIT",
 	"scripts": {
 		"clean": "rm -rf build",
@@ -59,6 +59,7 @@
 		"ts-node": "^7.0.0",
 		"tslint": "^5.11.0",
 		"tslint-config-prettier": "^1.14.0",
-		"typescript": "^3.0.1"
+		"typescript": "^3.0.1",
+		"vsce": "^1.79.5"
 	}
 }

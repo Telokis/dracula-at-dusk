@@ -6,7 +6,7 @@ export default (colors: Colors): TokenSettings[] => [
   params(colors),
   invocation(colors),
   decorators(colors),
-  magicFunctions(colors)
+  magicFunctions(colors),
 ];
 
 function definitions({ base }: Colors): TokenSettings {
@@ -14,8 +14,8 @@ function definitions({ base }: Colors): TokenSettings {
     name: 'Function definitions',
     scope: ['meta.definition.function', 'meta.definition.method'],
     settings: {
-      foreground: base.green
-    }
+      foreground: base.orange,
+    },
   };
 }
 
@@ -26,11 +26,11 @@ function params({ base }: Colors): TokenSettings {
       'entity.name.variable.parameter',
       'meta.at-rule.function variable',
       'meta.at-rule.mixin variable',
-      'variable.parameter'
+      'variable.parameter',
     ],
     settings: {
-      foreground: base.orange
-    }
+      foreground: base.cyan,
+    },
   };
 }
 
@@ -41,11 +41,11 @@ function invocation({ base }: Colors): TokenSettings {
       'meta.function-call.generic',
       'meta.function-call.object',
       'meta.function-call.static',
-      'keyword.operator.function.infix'
+      'keyword.operator.function.infix',
     ],
     settings: {
-      foreground: base.cyan
-    }
+      foreground: base.cyan,
+    },
   };
 }
 
@@ -55,11 +55,11 @@ function decorators({ base }: Colors): TokenSettings {
     scope: [
       'meta.decorator variable.other.readwrite',
       'meta.decorator variable.other.property',
-      'meta.decorator variable.other.object'
+      'meta.decorator variable.other.object',
     ],
     settings: {
-      foreground: base.green
-    }
+      foreground: base.orange,
+    },
   };
 }
 
@@ -68,7 +68,7 @@ function magicFunctions({ base }: Colors): TokenSettings {
     name: 'Magic functions',
     scope: ['support.function.magic'],
     settings: {
-      foreground: base.purple
-    }
+      foreground: base.purple,
+    },
   };
 }

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1
+
+- Changed colors so that green and cyan are more visible.
+- Changed token colors fo that function declaration are in orange.
+- Changed typescript types to green.
+
 ## 1.0.0
 
 Initial release!

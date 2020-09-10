@@ -5,9 +5,9 @@ import { ANSIColors, BaseColors, MiscColors, Theme } from '../settings/Theme';
 const base: BaseColors = {
   bg: '#0E1419',
   fg: '#EBEBE6',
-  cyan: '#ACE7FF',
-  green: '#AFF8DB',
-  orange: '#F2AF66',
+  cyan: '#5EE4F1',
+  green: '#4EEE94',
+  orange: '#FBC78D',
   pink: '#F2ACDC',
   purple: '#9E92F2',
   red: '#F2A2A2',

@@ -7,14 +7,14 @@ export default (colors: Colors): TokenSettings[] => [
   specialLanguageClasses(colors),
   classesInUse(colors),
   ...functions(colors),
-  ...typings(colors)
+  ...typings(colors),
 ];
 
 function prototypeProperty({ base }: Colors): TokenSettings {
   return {
     name: 'TypeScript prototype prop',
     scope: ['support.variable.property.ts', 'support.variable.property.tsx'],
-    settings: { foreground: base.purple }
+    settings: { foreground: base.purple },
   };
 }
 
@@ -23,8 +23,8 @@ function constants({ base }: Colors): TokenSettings {
     name: 'TypeScript constant definitions',
     scope: ['variable.other.constant.ts', 'variable.other.constant.tsx'],
     settings: {
-      foreground: base.cyan
-    }
+      foreground: base.cyan,
+    },
   };
 }
 
@@ -39,11 +39,11 @@ function specialLanguageClasses({ base }: Colors): TokenSettings {
       'support.class.console.tsx',
       'support.type.object.module.tsx',
       'support.class.promise.tsx',
-      'support.constant.json.tsx'
+      'support.constant.json.tsx',
     ],
     settings: {
-      foreground: base.green
-    }
+      foreground: base.green,
+    },
   };
 }
 
@@ -57,19 +57,19 @@ function functions({ base }: Colors): TokenSettings[] {
         'meta.definition.property.ts entity.name.function.ts',
         'meta.object-literal.key.tsx entity.name.function.tsx',
         'meta.var.expr.tsx meta.definition.variable.tsx entity.name.function.tsx',
-        'meta.definition.property.tsx entity.name.function.tsx'
+        'meta.definition.property.tsx entity.name.function.tsx',
       ],
       settings: {
-        foreground: base.green
-      }
+        foreground: base.orange,
+      },
     },
     {
       name: 'TS function invocation',
       scope: ['meta.function-call.ts', 'meta.function-call.tsx'],
       settings: {
-        foreground: base.cyan
-      }
-    }
+        foreground: base.cyan,
+      },
+    },
   ];
 }
 
@@ -78,8 +78,8 @@ function classesInUse({ base }: Colors): TokenSettings {
     name: 'TypeScript classes in use',
     scope: ['support.class.ts', 'support.class.tsx'],
     settings: {
-      foreground: base.green
-    }
+      foreground: base.green,
+    },
   };
 }
 
@@ -93,11 +93,11 @@ function typings({ base }: Colors): TokenSettings[] {
         'entity.name.type.enum.ts',
         'entity.name.type.alias.tsx',
         'entity.name.type.interface.tsx',
-        'entity.name.type.enum.tsx'
+        'entity.name.type.enum.tsx',
       ],
       settings: {
-        foreground: base.green
-      }
+        foreground: base.green,
+      },
     },
     {
       name: 'TS Typing Uses',
@@ -107,11 +107,11 @@ function typings({ base }: Colors): TokenSettings[] {
         'entity.name.type.ts',
         'support.type.primitive.tsx',
         'support.type.builtin.tsx',
-        'entity.name.type.tsx'
+        'entity.name.type.tsx',
       ],
       settings: {
-        foreground: base.cyan
-      }
+        foreground: base.green,
+      },
     },
     {
       name: 'TS Generics / Type Parameters',
@@ -119,11 +119,11 @@ function typings({ base }: Colors): TokenSettings[] {
         'meta.type.parameters.ts support.type.primitive.ts',
         'meta.type.parameters.ts entity.name.type.ts',
         'meta.type.parameters.tsx support.type.primitive.tsx',
-        'meta.type.parameters.tsx entity.name.type.tsx'
+        'meta.type.parameters.tsx entity.name.type.tsx',
       ],
       settings: {
-        foreground: base.orange
-      }
+        foreground: base.cyan,
+      },
     },
     {
       name: 'TS Generics Punctuation',
@@ -131,11 +131,11 @@ function typings({ base }: Colors): TokenSettings[] {
         'punctuation.definition.typeparameters.begin.ts',
         'punctuation.definition.typeparameters.end.ts',
         'punctuation.definition.typeparameters.begin.tsx',
-        'punctuation.definition.typeparameters.end.tsx'
+        'punctuation.definition.typeparameters.end.tsx',
       ],
       settings: {
-        foreground: base.pink
-      }
-    }
+        foreground: base.pink,
+      },
+    },
   ];
 }
