@@ -1,7 +1,7 @@
 node_modules
 theme
 build
-
+*.vsix
 # Logs + dependency pieces
 logs
 *.log

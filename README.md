@@ -13,7 +13,7 @@ A fork of [Dracula at Night Official](https://github.com/bceskavich/dracula-at-n
 
 ## Contributing
 
-If you'd like to contribute to this theme, please read the [contributing guidelines](./.github/CONTRIBUTING.md).
+If you'd like to contribute to this theme, please read the [contributing guidelines](./CONTRIBUTING.md).
 
 ## License
 

@@ -3,7 +3,7 @@
 	"version": "1.0.0",
 	"displayName": "Dracula At Dusk",
 	"description": "Dracula At Dusk — A Dracula at night fork, with a pastel flavor",
-	"publisher": "Telokis",
+	"publisher": "Telokis2",
 	"license": "MIT",
 	"scripts": {
 		"clean": "rm -rf build",
@@ -13,7 +13,8 @@
 		"eject": "./bootstrap.sh eject",
 		"dev": "yarn run eject && yarn run build && yarn run attach",
 		"vscode:prepublish": "yarn run build",
-		"format": "prettier --write 'src/**/*.ts'"
+		"format": "prettier --write 'src/**/*.ts'",
+		"package": "npx vsce package --baseContentUrl https://gitlab.com/Telokis/dracula-at-dusk/-/blob/master --baseImagesUrl https://gitlab.com/Telokis/dracula-at-dusk/-/raw/master"
 	},
 	"maintainers": [
 		"Telokis <telokis0@gmail.com>"
@@ -35,6 +36,7 @@
 	"keywords": [
 		"dracula",
 		"dark",
+		"dusk",
 		"theme",
 		"color-theme"
 	],
