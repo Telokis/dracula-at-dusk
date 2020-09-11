@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3
+
+- Changed inactive tab foreground color to be more visible.
+
 ## 1.0.2
 
 - Increased contrast between selection and highlights.

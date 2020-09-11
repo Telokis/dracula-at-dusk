@@ -13,7 +13,7 @@ export default ({ base, misc }: Colors) => ({
   'tab.activeBorder': null,
   'tab.unfocusedActiveBorder': null,
   'tab.inactiveBackground': misc.container,
-  'tab.inactiveForeground': misc.activeBorder,
+  'tab.inactiveForeground': base.fg + 'AA',
   'tab.unfocusedActiveForeground': null,
   'tab.unfocusedInactiveForeground': null,
 
