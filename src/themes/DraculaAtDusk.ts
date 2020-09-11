@@ -48,7 +48,7 @@ const misc: MiscColors = {
   bgDark: '#21222C',
   bgDarker: '#191A21',
   purpleDarker: '#574473',
-  selection: '#44475A',
+  selection: '#666666',
   menuHover: '#3A434D',
 };
 

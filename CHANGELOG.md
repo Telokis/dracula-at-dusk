@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- Increased contrast between selection and highlights.
+
 ## 1.0.1
 
 - Changed colors so that green and cyan are more visible.

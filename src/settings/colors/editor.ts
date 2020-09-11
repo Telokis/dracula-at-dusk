@@ -9,6 +9,7 @@ export default ({ base, misc }: Colors) => ({
   'editorLineNumber.activeForeground': base.cyan,
   'editorCursor.foreground': base.cyan,
   'editor.selectionBackground': misc.selection,
+  'editor.selectionHighlightBackground': misc.selection + '00',
   'editor.selectionHighlightBorder': base.orange,
   'editor.inactiveSelectionBackground': null,
   'editor.wordHighlightBackground': alpha(base.cyan, 50),
@@ -47,5 +48,5 @@ export default ({ base, misc }: Colors) => ({
   'editorGutter.background': null,
   'editorGutter.modifiedBackground': alpha(base.orange, 80),
   'editorGutter.addedBackground': alpha(base.green, 80),
-  'editorGutter.deletedBackground': alpha(base.red, 80)
+  'editorGutter.deletedBackground': alpha(base.red, 80),
 });
