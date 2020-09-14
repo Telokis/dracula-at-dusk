@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.5
+
+- Made selection color brighter.
+- Made comment color brighter.
+
+## 1.0.4
+
+- Made selection color darker.
+
 ## 1.0.3
 
 - Changed inactive tab foreground color to be more visible.

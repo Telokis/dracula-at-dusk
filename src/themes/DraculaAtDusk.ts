@@ -36,7 +36,7 @@ const ansi: ANSIColors = {
 };
 
 const misc: MiscColors = {
-  comment: '#6272A4',
+  comment: '#818eb6',
   activeBorder: '#6272A4',
   lineHighlight: '#253340',
   container: '#253340',
@@ -48,7 +48,7 @@ const misc: MiscColors = {
   bgDark: '#21222C',
   bgDarker: '#191A21',
   purpleDarker: '#574473',
-  selection: '#666666',
+  selection: '#555555',
   menuHover: '#3A434D',
 };
 
