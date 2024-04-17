@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.6
+
+- Added border color for sticky scroll block.
+- Added shadow color for sticky scroll block.
+
 ## 1.0.5
 
 - Made selection color brighter.

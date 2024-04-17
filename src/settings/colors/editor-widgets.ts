@@ -16,5 +16,7 @@ export default ({ base, misc }: Colors) => ({
   'debugExceptionWidget.border': null,
   'editorMarkerNavigation.background': misc.bgDark,
   'editorMarkerNavigationError.background': null,
-  'editorMarkerNavigationWarning.background': null
+  'editorMarkerNavigationWarning.background': null,
+  'editorStickyScroll.border': misc.bgLighter,
+  'editorStickyScroll.shadow': misc.tabDropBg,
 });
