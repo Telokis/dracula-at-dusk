@@ -14,7 +14,7 @@
 		"dev": "npm run eject && npm run build && npm run attach",
 		"vscode:prepublish": "npm run build",
 		"format": "prettier --write 'src/**/*.ts'",
-		"package": "npx vsce package --baseContentUrl https://gitlab.com/Telokis/dracula-at-dusk/-/blob/master --baseImagesUrl https://gitlab.com/Telokis/dracula-at-dusk/-/raw/master"
+		"package": "npx vsce package --baseContentUrl https://github.com/Telokis/dracula-at-dusk/-/blob/master --baseImagesUrl https://github.com/Telokis/dracula-at-dusk/-/raw/master"
 	},
 	"maintainers": [
 		"Telokis <telokis0@gmail.com>"
@@ -22,10 +22,10 @@
 	"contributors": [],
 	"repository": {
 		"type": "git",
-		"url": "https://gitlab.com/Telokis/dracula-at-dusk.git"
+		"url": "https://github.com/Telokis/dracula-at-dusk.git"
 	},
 	"bugs": {
-		"url": "https://gitlab.com/Telokis/dracula-at-dusk/issues"
+		"url": "https://github.com/Telokis/dracula-at-dusk/issues"
 	},
 	"engines": {
 		"vscode": "^1.13.0"
